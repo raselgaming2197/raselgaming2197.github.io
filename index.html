@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SVPI Self Service — Choice Slip, Result & Account Recovery Help</title>
+<meta name="description" content="SVPI choice slip reschedule, exam result and account recovery self-service help. No SVPI password is ever asked or stored here.">
+<style>
+:root{--green:#0b7a55;--dark:#0d2b23;--bg:#f4f8f6;--card:#fff;--muted:#5b6b64;--line:#dfe9e3;--amber:#fff7e6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:#14201b}
+header{background:linear-gradient(135deg,var(--dark),var(--green));color:#fff;padding:44px 20px 36px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+h1{margin:0 0 10px;font-size:clamp(28px,5vw,44px);line-height:1.15}
+.sub{opacity:.92;max-width:760px;line-height:1.6}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:13px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:-22px auto 26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 28px rgba(13,43,35,.08)}
+.card h2{margin:0 0 8px;font-size:21px}.card p{color:var(--muted);line-height:1.6}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;font-size:15px}
+.btn.secondary{background:#e8f2ed;color:var(--dark)}
+section{margin:28px auto}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+label{display:block;font-weight:650;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #c9d8cf;border-radius:12px;font-size:15px;background:#fff}
+textarea{min-height:150px}
+.notice{background:var(--amber);border:1px solid #f0d48a;border-radius:14px;padding:16px;line-height:1.6}
+ol{line-height:1.9;color:#24352e}
+footer{color:var(--muted);padding:30px 20px 44px;text-align:center;line-height:1.7}
+.small{font-size:13px;color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="badge">🔒 এখানে SVPI password কখনো চাওয়া হয় না</div>
+<h1>SVPI Self Service</h1>
+<p class="sub">Choice slip reschedule, exam result/marksheet এবং account recovery — নিজেই করুন official SVPI website থেকে। এই site আপনাকে step-by-step guide, document checklist এবং ready support-ticket লেখা তৈরি করে দেবে। আপনার SVPI password শুধু official site-এই দেবেন, এখানে নয়।</p>
+</div></header>
+
+<main class="wrap">
+<div class="grid">
+<div class="card"><h2>📅 Choice Slip / Reschedule</h2><p>Official SVPI account-এ login করে choice slip দেখুন, exam date reschedule করুন এবং নতুন slip download করুন।</p><div class="row"><a class="btn" href="https://svp-international.qiwa.sa/home" target="_blank" rel="noopener">Official SVPI খুলুন</a></div></div>
+<div class="card"><h2>🏆 Result / Marksheet</h2><p>Exam result এবং certificate official portal-এর Applicant Result অংশ থেকে দেখুন। Result download করে নিজের কাছে রাখুন।</p><div class="row"><a class="btn" href="https://svp-international.qiwa.sa/home" target="_blank" rel="noopener">Result দেখুন</a></div></div>
+<div class="card"><h2>🔑 Account Recovery</h2><p>Email/password ভুলে গেলে নিচের automated form দিয়ে support ticket-এর লেখা তৈরি করুন, তারপর official support-এ submit করুন।</p><div class="row"><a class="btn secondary" href="#recovery">Recovery form</a></div></div>
+</div>
+
+<section class="panel">
+<h2>কীভাবে কাজ করে?</h2>
+<ol>
+<li>উপরের official SVPI button-এ click করুন।</li>
+<li>নিজের SVPI email/password শুধু official site-এ login করুন।</li>
+<li>Choice slip reschedule অথবা result/marksheet নিজেই download করুন।</li>
+<li>Account recovery লাগলে নিচের form পূরণ করুন — site automatically English support-ticket লেখা বানিয়ে দেবে।</li>
+<li>সেই লেখা copy করে official SVPI Support-এ ticket খুলে passport + NID + photo attach করুন।</li>
+</ol>
+<div class="notice"><strong>সতর্কতা:</strong> কেউ আপনার SVPI password চাইলে দেবেন না। এই website কোনো password collect বা store করে না। এটি SVPI/PACC-এর official website নয়; official কাজ সবসময় svp-international.qiwa.sa থেকে করুন।</div>
+</section>
+
+<section class="panel" id="recovery">
+<h2>Automated Account Recovery Ticket Generator</h2>
+<p class="small">তথ্য শুধু আপনার browser-এই ব্যবহার হয়, কোথাও পাঠানো বা save করা হয় না। Passport/NID number এখানে লিখবেন না।</p>
+<label>আপনার নাম (passport অনুযায়ী)</label>
+<input id="name" placeholder="MD SHAHINUR">
+<label>নতুন email (যেটা SVPI account-এ বসাতে চান)</label>
+<input id="email" type="email" placeholder="yourname@gmail.com">
+<label>সমস্যা</label>
+<select id="problem">
+<option value="I forgot the email and password used for my SVPI registration.">Registration email ও password ভুলে গেছি</option>
+<option value="I forgot my SVPI account password.">শুধু password ভুলে গেছি</option>
+<option value="I need to update the email address on my SVPI account.">Email update করতে চাই</option>
+</select>
+<label>আগের ticket number থাকলে (optional)</label>
+<input id="ticket" placeholder="SVPIN0000000">
+<div class="row"><button class="btn" onclick="generate()">Ticket লেখা তৈরি করুন</button><button class="btn secondary" onclick="copyText()">Copy করুন</button></div>
+<label>Ready ticket description</label>
+<textarea id="output" readonly placeholder="Form পূরণ করে button চাপুন"></textarea>
+<p class="small">Ticket submit করার সময় attach করুন: passport copy, NID front/back এবং passport-size photo। Official support চাইলে BMET Dhaka office-এ passport, NID এবং work visa/test appointment ticket (থাকলে) নিয়ে যেতে হতে পারে।</p>
+<div class="row"><a class="btn" href="https://svp-international.qiwa.sa/home" target="_blank" rel="noopener">Official Support-এ যান</a></div>
+</section>
+
+<section class="panel">
+<h2>Document Checklist</h2>
+<ol>
+<li>Passport copy</li>
+<li>National ID (NID) front ও back</li>
+<li>Passport-size photo</li>
+<li>Choice slip / test appointment ticket (থাকলে)</li>
+<li>Work visa (থাকলে)</li>
+</ol>
+</section>
+</main>
+<footer>SVPI Self Service Help<br><span class="small">Independent help website. Not affiliated with SVPI, PACC, Qiwa or BMET.</span></footer>
+<script>
+function generate(){
+ const name=document.getElementById('name').value.trim()||'YOUR NAME';
+ const email=document.getElementById('email').value.trim()||'your-new-email@gmail.com';
+ const problem=document.getElementById('problem').value;
+ const ticket=document.getElementById('ticket').value.trim();
+ const ref=ticket?` My previous ticket number is ${ticket}.`:'';
+ document.getElementById('output').value=`Hello, ${problem}${ref} Please replace the registration email on my SVPI account with ${email} so I can reset my password and book/reschedule my exam. I have attached a copy of my passport, my National ID (front and back), and a passport-size photo. If possible, please complete the email update online using these documents. Thank you. ${name}`;
+}
+function copyText(){
+ const t=document.getElementById('output');
+ if(!t.value) generate();
+ t.select(); document.execCommand('copy');
+ alert('Ticket লেখা copy হয়েছে');
+}
+</script>
+</body>
+</html>
