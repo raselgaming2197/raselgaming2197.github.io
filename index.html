@@ -28,6 +28,13 @@ ol{line-height:1.9;color:#24352e}
 footer{color:var(--muted);padding:30px 20px 44px;text-align:center;line-height:1.7}
 .small{font-size:13px;color:var(--muted)}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.tabs a{background:#fff;border:1px solid var(--line);color:var(--dark);text-decoration:none;padding:10px 16px;border-radius:999px;font-weight:700}
+.tabs a:hover{background:var(--green);color:#fff}
+#ttcList{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+#ttcList li{background:#f7fbf9;border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.6}
+#ttcList li strong{color:var(--dark);font-size:17px}
+#ttcSearch{margin:10px 0 16px}
 </style>
 </head>
 <body>
@@ -38,7 +45,8 @@ footer{color:var(--muted);padding:30px 20px 44px;text-align:center;line-height:1
 </div></header>
 
 <main class="wrap">
-<div class="grid">
+<nav class="tabs"><a href="#services">সেবা</a><a href="#ttc-trades">TTC ও Trade</a><a href="#recovery">Account Recovery</a><a href="#checklist">Document Checklist</a></nav>
+<div class="grid" id="services">
 <div class="card"><h2>📅 Choice Slip / Reschedule</h2><p>Official SVPI account-এ login করে choice slip দেখুন, exam date reschedule করুন এবং নতুন slip download করুন।</p><div class="row"><a class="btn" href="https://svp-international.qiwa.sa/home" target="_blank" rel="noopener">Official SVPI খুলুন</a></div></div>
 <div class="card"><h2>🏆 Result / Marksheet</h2><p>Exam result এবং certificate official portal-এর Applicant Result অংশ থেকে দেখুন। Result download করে নিজের কাছে রাখুন।</p><div class="row"><a class="btn" href="https://svp-international.qiwa.sa/home" target="_blank" rel="noopener">Result দেখুন</a></div></div>
 <div class="card"><h2>🔑 Account Recovery</h2><p>Email/password ভুলে গেলে নিচের automated form দিয়ে support ticket-এর লেখা তৈরি করুন, তারপর official support-এ submit করুন।</p><div class="row"><a class="btn secondary" href="#recovery">Recovery form</a></div></div>
@@ -134,7 +142,7 @@ footer{color:var(--muted);padding:30px 20px 44px;text-align:center;line-height:1
 <p class="small">তালিকা পরিবর্তন হতে পারে। Booking-এর সময় official portal-এ city অনুযায়ী centre system automatically দেয়।</p>
 </section>
 
-<section class="panel">
+<section class="panel" id="checklist">
 <h2>Document Checklist</h2>
 <ol>
 <li>Passport copy</li>
